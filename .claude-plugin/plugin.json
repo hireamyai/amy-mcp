@@ -1,0 +1,23 @@
+{
+  "name": "hire-amy",
+  "displayName": "Hire Amy",
+  "version": "1.0.0",
+  "description": "Run email and SMS marketing for a Shopify store from Claude: review results, plan and approve campaigns, and set Amy up from start to finish.",
+  "author": {
+    "name": "Hire Amy",
+    "email": "help@hireamy.ai",
+    "url": "https://hireamy.ai"
+  },
+  "homepage": "https://hireamy.ai/ai-assistants/claude/",
+  "repository": "https://github.com/hireamyai/amy-mcp",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "email-marketing",
+    "sms-marketing",
+    "ecommerce",
+    "campaigns",
+    "automations"
+  ],
+  "privacyPolicyUrl": "https://hireamy.ai/privacy.html"
+}
