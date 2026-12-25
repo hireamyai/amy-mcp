@@ -3,8 +3,12 @@
   "name": "io.github.hireamyai/amy",
   "title": "Hire Amy",
   "description": "AI email and SMS marketer for Shopify: results, campaign calendar, draft approvals and store setup.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://hireamy.ai/ai-assistants/",
+  "repository": {
+    "url": "https://github.com/hireamyai/amy-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",

@@ -19,13 +19,14 @@ Call `get_calendar` for the month. If a send already covers the idea, work on th
 ## 3. Write it
 
 - For a send on the calendar: `write_calendar_draft`, then `get_calendar_send`.
+- For a day with nothing on it: `plan_calendar_send`, then `direct_calendar_send` with what it is about.
 - For a new campaign: `draft_campaign` with the goal. Pass `body` only when the merchant has given exact words.
-- For changes: `revise_draft` with the merchant's own instruction, or `change_draft` for the subject line or audience.
+- For changes: `revise_draft` with the merchant's own instruction, or `change_draft` for the subject line or audience. `change_send_options` changes the offer, look, products or picture.
 - For a different idea on the same day: `rethink_calendar_send` with notes on what was wrong.
 
 ## 4. Show it, then ask
 
-Show the subject line, the copy, who it reaches and when it goes out. Then ask for a yes. Approval of one send is not approval of the next.
+Show the subject line, the copy, who it reaches and when it goes out. `email_me_this_draft` puts it in the owner's own inbox if they want to see it there. Then ask for a yes. Approval of one send is not approval of the next.
 
 ## 5. Book it
 

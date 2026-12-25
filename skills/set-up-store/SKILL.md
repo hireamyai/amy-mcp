@@ -29,14 +29,15 @@ Then call `get_setup_steps` again. Repeat until nothing is left. Ask for one thi
 | Discounts Amy may use | `set_offers` |
 | Sending domain and its DNS records | `add_email_domain`, `check_email_domain` |
 | Automations | `list_automations`, `get_automation`, `switch_automation`, `edit_automation` |
-| Signup popup | `switch_signup_popup` |
+| Logo, color and voice | `get_brand`, `set_brand` |
+| Signup popup | `get_signup_popup`, `edit_signup_popup`, `switch_signup_popup` |
 
 ## Take care with
 
 - **Facts**: ask for the mailing address, offers and domain. Do not guess them.
 - **The sending domain**: use a subdomain that nothing else sends from. DNS changes can take a few hours, so carry on with other steps while waiting.
 - **How the list was collected**: the merchant confirms this in Amy. It is their word, so nobody can answer it for them.
-- **Edits to automations and store credit**: the first call only shows a preview. Show it, get a yes, then save with the code it gave.
+- **Edits to automations, store credit, the brand and the popup**: the first call only shows a preview. Show it, get a yes, then save with the code it gave.
 
 ## Going live
 

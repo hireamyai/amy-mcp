@@ -17,6 +17,8 @@ Amy costs $10 a month, including 2,000 emails and a sending number. After that i
 - "How did last week's campaigns do, and what is waiting on me?"
 - "Show me what goes out in the next two weeks."
 - "How many people haven't ordered in 90 days? Write them an email."
+- "Write everything still planned for this month so I can read it."
+- "Which ads and pages are bringing new subscribers?"
 - "Make Thursday's subject line shorter, then show it to me."
 - "Which automations are on, and what does the cart reminder say?"
 - "Set up email and SMS for my new store."
@@ -27,7 +29,7 @@ Amy costs $10 a month, including 2,000 emails and a sending number. After that i
 
 1. Open **Customize**, then **Connectors**, and add a custom connector.
 2. Name it Amy and paste `https://app.hireamy.ai/mcp`.
-3. Press **Connect**, enter your Shopify store, and choose what Claude may do.
+3. Press **Connect**, pick your store in Shopify, and choose what Claude may do.
 
 [Step-by-step guide for Claude](https://hireamy.ai/ai-assistants/claude/)
 
@@ -59,16 +61,16 @@ A store that does not have Amy yet is taken to Shopify's own install screen firs
 
 ## What can the assistant do?
 
-You choose one of three permissions when you connect. You can remove the connection at any time in Amy, under Settings.
+You choose one of three permissions when you connect. You can remove the connection at any time in Amy, under Settings, then Integrations.
 
 | Permission | What it allows |
 |---|---|
-| **View only** | Read results, campaigns, the calendar, drafts, automations, audience sizes and signup popup numbers |
-| **View and approve** | Also write and rewrite drafts, and approve, move, skip, book or cancel sends |
-| **View, approve and set up** | Also business details, offers, the sending domain, automations, store credit, the signup popup, and going live |
+| **View only** | Read results, campaigns, the calendar, drafts, automations, audience sizes, the signup popup and where signups come from |
+| **View and approve** | Also plan, write and rewrite sends, and approve, move, skip, book, cancel or stop them |
+| **View, approve and set up** | Also business details, offers, the sending domain, automations, store credit, the brand, the signup popup, and going live |
 
 <details>
-<summary><strong>All 36 tools</strong></summary>
+<summary><strong>All 57 tools</strong></summary>
 
 | Tool | What it does | Permission |
 |---|---|---|
@@ -88,6 +90,10 @@ You choose one of three permissions when you connect. You can remove the connect
 | `get_setup_steps` | The setup guide: what is done and what is left | View only |
 | `list_stores` | The stores this connection can work on | View only |
 | `connect_store` | Add another of your stores, with a one-time code you make in Amy | View only |
+| `get_signup_popup` | The signup popup in full: words, look, offer, and when and where it shows | View only |
+| `get_brand` | The brand Amy writes with: voice, words to avoid, logo, color and website | View only |
+| `get_signup_sources` | How many new subscribers each channel, campaign, keyword or page brought | View only |
+| `list_recent_signups` | Recent signups one by one, flagged if they look fake. No name, address or number | View only |
 | `draft_campaign` | Write a new email or text campaign, or use your exact words | View and approve |
 | `change_draft` | Change a draft’s audience or subject line | View and approve |
 | `write_calendar_draft` | Write the copy for a planned send | View and approve |
@@ -99,6 +105,15 @@ You choose one of three permissions when you connect. You can remove the connect
 | `move_calendar_send` | Move a planned send to another day or time | View and approve |
 | `skip_calendar_send` | Skip a planned send | View and approve |
 | `cancel_campaign` | Cancel a booked campaign before it goes out | View and approve |
+| `plan_calendar_send` | Add an email or text to a day on the calendar | View and approve |
+| `direct_calendar_send` | Tell Amy what a planned send should say, and have her write it | View and approve |
+| `restore_calendar_send` | Put back a send you skipped, while its day is still ahead | View and approve |
+| `write_calendar_month` | Write every unwritten send in a month, so you can read them together | View and approve |
+| `change_send_options` | Change a send’s offer, look, products or picture before it is approved | View and approve |
+| `dismiss_draft` | Take a draft you will not use off the list | View and approve |
+| `email_me_this_draft` | Email a draft to the store owner’s own address | View and approve |
+| `stop_campaign` | Stop the rest of a campaign that goes out over several days | View and approve |
+| `ask_support` | Ask Hire Amy a question or report a problem | View and approve |
 | `set_business_details` | Store name, mailing address, reply-to address and owner’s first name | View, approve and set up |
 | `set_offers` | The discounts Amy may use | View, approve and set up |
 | `add_email_domain` | Start a sending domain and get its DNS records | View, approve and set up |
@@ -108,6 +123,14 @@ You choose one of three permissions when you connect. You can remove the connect
 | `set_store_credit` | Change store credit after an order, with a preview first | View, approve and set up |
 | `switch_signup_popup` | Turn the signup popup on or off | View, approve and set up |
 | `start_sending` | The last setup step: switch sending on | View, approve and set up |
+| `edit_signup_popup` | Change the popup’s words, look or offer, with a preview first | View, approve and set up |
+| `set_popup_offer_test` | Test the popup’s offer against others you have approved | View, approve and set up |
+| `set_brand` | Set the logo, color, voice and words to avoid, with a preview first | View, approve and set up |
+| `remove_signups` | Stop marketing email to fake signups, with a preview first. Buyers are kept | View, approve and set up |
+| `set_automation_options` | Change an automation’s offer, look and which emails it sends, with a preview first | View, approve and set up |
+| `switch_back_in_stock` | Turn back-in-stock emails on or off | View, approve and set up |
+| `set_full_audience` | While a domain warms up, send to engaged people or the whole list, with a preview first | View, approve and set up |
+| `set_amy_emails` | Choose which emails Amy sends the store owner | View, approve and set up |
 </details>
 
 Every tool carries a title and hints that say whether it only reads or can change something, so your assistant knows when to ask you.
@@ -121,6 +144,13 @@ The plugin adds the Amy connector and three skills. Skills are written instructi
 | `weekly-review` | Reads the week's results and lists the decisions waiting on you |
 | `plan-campaign` | Takes a campaign from idea to a booked send, with your yes before it is booked |
 | `set-up-store` | Walks a store from a new install to live, one step at a time |
+
+To install it in Claude Code:
+
+```
+/plugin marketplace add hireamyai/amy-mcp
+/plugin install hire-amy@hire-amy
+```
 
 The plugin runs no code on your computer, has no hooks, and collects nothing. It connects to one address, `https://app.hireamy.ai/mcp`, which you sign in to yourself.
 
@@ -136,7 +166,7 @@ No. The server is hosted by Hire Amy. This repository holds the plugin, its skil
 
 ### Can the assistant email my customers without asking me?
 
-It has no tool that sends right away. A campaign is approved for a day and time, and can be cancelled until then. Changes to automations and store credit show a preview before they save. Turning Amy on for the first time is its own step, called `start_sending`.
+It has no tool that sends right away. A campaign is approved for a day and time, and can be cancelled until then. Changes to automations, store credit, the popup and the brand show a preview before they save. Turning Amy on for the first time is its own step, called `start_sending`.
 
 ### Does it work without Shopify?
 

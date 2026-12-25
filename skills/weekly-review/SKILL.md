@@ -14,6 +14,7 @@ Give the merchant a short, honest read of the last week and the few decisions wa
 3. `list_campaigns`, then `get_campaign` for the sends that went out in the week.
 4. `get_calendar`: what goes out in the next seven days, and which sends are still waiting for approval.
 5. `list_drafts`: drafts nobody has decided on.
+6. `get_signup_sources`: what brought new subscribers.
 
 If more than one store is connected, name the store in every call and in the answer.
 

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "hire-amy",
+  "description": "Hire Amy's official Claude plugin: email and SMS marketing for Shopify stores.",
+  "owner": { "name": "Hire Amy", "email": "help@hireamy.ai" },
+  "plugins": [
+    {
+      "name": "hire-amy",
+      "source": "./",
+      "description": "Run email and SMS marketing for a Shopify store from Claude: review results, plan and approve campaigns, and set Amy up from start to finish.",
+      "homepage": "https://hireamy.ai/ai-assistants/claude/"
+    }
+  ]
+}
