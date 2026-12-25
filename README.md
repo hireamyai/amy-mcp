@@ -166,7 +166,7 @@ No. The server is hosted by Hire Amy. This repository holds the plugin, its skil
 
 ### Can the assistant email my customers without asking me?
 
-It has no tool that sends right away. A campaign is approved for a day and time, and can be cancelled until then. Changes to automations, store credit, the popup and the brand show a preview before they save. Turning Amy on for the first time is its own step, called `start_sending`.
+It has no tool that sends a campaign right away. The only instant email is a draft sent to your own address. A campaign is approved for a day and time, and can be cancelled until then. Changes to automations, store credit, the popup and the brand show a preview before they save. Turning Amy on for the first time is its own step, called `start_sending`.
 
 ### Does it work without Shopify?
 
